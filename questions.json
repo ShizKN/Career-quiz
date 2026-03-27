@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Tu passes un samedi libre, tu fais quoi ?",
+    "options": ["Je code un projet perso", "Je lis / j'écris", "Je démonte un appareil pour voir comment ça marche", "Je joue en ligne avec des amis"]
+  },
+  {
+    "question": "Dans un groupe, tu es plutôt...",
+    "options": ["Celui qui organise et planifie", "Celui qui a les idées créatives", "Celui qui règle les problèmes techniques", "Celui qui motive les autres"]
+  },
+  {
+    "question": "Ce qui t'attire le plus dans un futur job ?",
+    "options": ["Résoudre des problèmes complexes", "Créer des choses visibles", "Avoir un impact sur les gens", "Gagner beaucoup d'argent"]
+  },
+  {
+    "question": "Ton rapport aux maths ?",
+    "options": ["J'adore, c'est logique", "Ça va, j'en fais si besoin", "Je préfère les langues / lettres", "Je préfère le concret / le terrain"]
+  },
+  {
+    "question": "Quelle phrase te correspond le mieux ?",
+    "options": ["Je veux comprendre comment tout fonctionne", "Je veux exprimer ce que je ressens", "Je veux aider les autres directement", "Je veux diriger et prendre des décisions"]
+  }
+]
